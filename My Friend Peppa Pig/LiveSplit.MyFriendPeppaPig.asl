@@ -4,7 +4,7 @@ state("Crow Country")
 
 startup
 {
-    vars.Log = (Action<object>)(output => print("[Crow Country] " + output));
+    vars.Log = (Action<object>)(output => print("[My Friend Peppa Pig] " + output));
 
     Assembly.Load(File.ReadAllBytes("Components/asl-help")).CreateInstance("Unity");
     vars.Helper.LoadSceneManager = true;
